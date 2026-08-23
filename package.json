@@ -1,0 +1,45 @@
+{
+  "name": "gitvitals",
+  "version": "0.1.0",
+  "description": "Local-first repository health analytics: hotspots, bus factor, activity heatmap, commit quality and a letter-grade health score. Zero dependencies.",
+  "license": "MIT",
+  "type": "module",
+  "bin": {
+    "gitvitals": "./bin/gitvitals.js"
+  },
+  "main": "./src/cli.js",
+  "files": [
+    "bin/",
+    "src/",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": [
+    "git",
+    "analytics",
+    "hotspot",
+    "churn",
+    "technical-debt",
+    "code-quality",
+    "bus-factor",
+    "repository-health",
+    "cli",
+    "developer-tools",
+    "local-first",
+    "zero-dependency"
+  ],
+  "scripts": {
+    "test": "node --test test/"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/YOUR_GITHUB_USERNAME/gitvitals.git"
+  },
+  "bugs": {
+    "url": "https://github.com/YOUR_GITHUB_USERNAME/gitvitals/issues"
+  },
+  "homepage": "https://github.com/YOUR_GITHUB_USERNAME/gitvitals#readme"
+}
